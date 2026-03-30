@@ -111,16 +111,4 @@ python src/monitor.py
 streamlit run app.py
 ```
 
-## Example Interview Story
-### Databricks / Unity Catalog
-“In a Databricks-style workflow, I structured raw, cleaned, and curated datasets separately to simulate governed data layers. I used scalable preprocessing logic, tracked model experiments with MLflow, and documented how Unity Catalog would enforce consistent schemas, access control, and reusable feature sets. That setup improves pipeline reliability, model reproducibility, and downstream scalability.”
 
-### Copilot Studio / GenAI
-“I designed a lightweight operations assistant workflow that mirrors a Copilot Studio use case. The assistant handles supply-chain questions, surfaces model outputs, and escalates uncertain requests. In a production environment, this pattern would integrate with Microsoft 365, APIs, and structured knowledge sources to automate repetitive operational support.”
-
-## Future Enhancements
-- connect to real Databricks notebooks / jobs
-- log models to model registry
-- add drift dashboards
-- integrate Azure OpenAI / Microsoft Copilot Studio
-- add REST API endpoints for agent actions
